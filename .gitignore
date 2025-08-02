@@ -1,0 +1,9 @@
+# Ignore media files
+*.mp3
+*.wav
+*.flac
+
+# Optional:ignore images if too large
+*.png
+*.jpg
+*.jpeg
